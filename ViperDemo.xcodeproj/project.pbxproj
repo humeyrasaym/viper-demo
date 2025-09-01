@@ -13,6 +13,23 @@
 		333FE2502C6E4256008DE88F /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 333FE24F2C6E4256008DE88F /* Base */; };
 		333FE2522C6E4257008DE88F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 333FE2512C6E4257008DE88F /* Assets.xcassets */; };
 		333FE2552C6E4257008DE88F /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 333FE2542C6E4257008DE88F /* Base */; };
+		333FE25E2C6E4388008DE88F /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 333FE25D2C6E4388008DE88F /* Alamofire */; };
+		333FE2602C6E4388008DE88F /* AlamofireDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = 333FE25F2C6E4388008DE88F /* AlamofireDynamic */; };
+		333FE2622C7DE676008DE88F /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2612C7DE676008DE88F /* ViewModel.swift */; };
+		333FE2642C7DE6CE008DE88F /* ResponseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2632C7DE6CE008DE88F /* ResponseModel.swift */; };
+		333FE2662C7DE98B008DE88F /* UITableViewCell + Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2652C7DE98B008DE88F /* UITableViewCell + Extension.swift */; };
+		333FE26E2C7DFB25008DE88F /* PostListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE26D2C7DFB25008DE88F /* PostListViewController.swift */; };
+		333FE2702C7DFB59008DE88F /* PostListProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE26F2C7DFB59008DE88F /* PostListProtocols.swift */; };
+		333FE2722C7DFF6B008DE88F /* PostListInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2712C7DFF6B008DE88F /* PostListInteractor.swift */; };
+		333FE2742C7E021D008DE88F /* PostListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2732C7E021D008DE88F /* PostListPresenter.swift */; };
+		333FE2762C7E05CD008DE88F /* PostListRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2752C7E05CD008DE88F /* PostListRouter.swift */; };
+		333FE2782C7E066E008DE88F /* PostListViewController.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 333FE2772C7E066E008DE88F /* PostListViewController.storyboard */; };
+		333FE27F2C7F12AA008DE88F /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE27E2C7F12AA008DE88F /* DetailView.swift */; };
+		333FE2812C7F12C4008DE88F /* DetailProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2802C7F12C4008DE88F /* DetailProtocols.swift */; };
+		333FE2832C7F12D8008DE88F /* DetailPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2822C7F12D8008DE88F /* DetailPresenter.swift */; };
+		333FE2852C7F1307008DE88F /* DetailRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2842C7F1307008DE88F /* DetailRouter.swift */; };
+		333FE2872C7F131B008DE88F /* DetailInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2862C7F131B008DE88F /* DetailInteractor.swift */; };
+		333FE2892C7F1335008DE88F /* DetailEntitiy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FE2882C7F1335008DE88F /* DetailEntitiy.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +41,21 @@
 		333FE2512C6E4257008DE88F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		333FE2542C6E4257008DE88F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		333FE2562C6E4257008DE88F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		333FE2612C7DE676008DE88F /* ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		333FE2632C7DE6CE008DE88F /* ResponseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseModel.swift; sourceTree = "<group>"; };
+		333FE2652C7DE98B008DE88F /* UITableViewCell + Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITableViewCell + Extension.swift"; sourceTree = "<group>"; };
+		333FE26D2C7DFB25008DE88F /* PostListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListViewController.swift; sourceTree = "<group>"; };
+		333FE26F2C7DFB59008DE88F /* PostListProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListProtocols.swift; sourceTree = "<group>"; };
+		333FE2712C7DFF6B008DE88F /* PostListInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListInteractor.swift; sourceTree = "<group>"; };
+		333FE2732C7E021D008DE88F /* PostListPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListPresenter.swift; sourceTree = "<group>"; };
+		333FE2752C7E05CD008DE88F /* PostListRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListRouter.swift; sourceTree = "<group>"; };
+		333FE2772C7E066E008DE88F /* PostListViewController.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = PostListViewController.storyboard; sourceTree = "<group>"; };
+		333FE27E2C7F12AA008DE88F /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		333FE2802C7F12C4008DE88F /* DetailProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailProtocols.swift; sourceTree = "<group>"; };
+		333FE2822C7F12D8008DE88F /* DetailPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailPresenter.swift; sourceTree = "<group>"; };
+		333FE2842C7F1307008DE88F /* DetailRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailRouter.swift; sourceTree = "<group>"; };
+		333FE2862C7F131B008DE88F /* DetailInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailInteractor.swift; sourceTree = "<group>"; };
+		333FE2882C7F1335008DE88F /* DetailEntitiy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailEntitiy.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,6 +63,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				333FE25E2C6E4388008DE88F /* Alamofire in Frameworks */,
+				333FE2602C6E4388008DE88F /* AlamofireDynamic in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -56,15 +90,102 @@
 		333FE2472C6E4256008DE88F /* ViperDemo */ = {
 			isa = PBXGroup;
 			children = (
+				333FE27C2C7F122D008DE88F /* Modules */,
 				333FE2482C6E4256008DE88F /* AppDelegate.swift */,
 				333FE24A2C6E4256008DE88F /* SceneDelegate.swift */,
+				333FE2652C7DE98B008DE88F /* UITableViewCell + Extension.swift */,
 				333FE24C2C6E4256008DE88F /* ViewController.swift */,
+				333FE2612C7DE676008DE88F /* ViewModel.swift */,
 				333FE24E2C6E4256008DE88F /* Main.storyboard */,
 				333FE2512C6E4257008DE88F /* Assets.xcassets */,
 				333FE2532C6E4257008DE88F /* LaunchScreen.storyboard */,
 				333FE2562C6E4257008DE88F /* Info.plist */,
 			);
 			path = ViperDemo;
+			sourceTree = "<group>";
+		};
+		333FE2672C7DFA48008DE88F /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				333FE26F2C7DFB59008DE88F /* PostListProtocols.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		333FE2682C7DFA68008DE88F /* Entitiy */ = {
+			isa = PBXGroup;
+			children = (
+				333FE2632C7DE6CE008DE88F /* ResponseModel.swift */,
+			);
+			path = Entitiy;
+			sourceTree = "<group>";
+		};
+		333FE2692C7DFA74008DE88F /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				333FE2712C7DFF6B008DE88F /* PostListInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		333FE26A2C7DFA7D008DE88F /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				333FE2752C7E05CD008DE88F /* PostListRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		333FE26B2C7DFA88008DE88F /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				333FE2732C7E021D008DE88F /* PostListPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		333FE26C2C7DFA91008DE88F /* View */ = {
+			isa = PBXGroup;
+			children = (
+				333FE26D2C7DFB25008DE88F /* PostListViewController.swift */,
+				333FE2772C7E066E008DE88F /* PostListViewController.storyboard */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		333FE27B2C7F121A008DE88F /* HomeView */ = {
+			isa = PBXGroup;
+			children = (
+				333FE26C2C7DFA91008DE88F /* View */,
+				333FE26B2C7DFA88008DE88F /* Presenter */,
+				333FE26A2C7DFA7D008DE88F /* Router */,
+				333FE2692C7DFA74008DE88F /* Interactor */,
+				333FE2682C7DFA68008DE88F /* Entitiy */,
+				333FE2672C7DFA48008DE88F /* Protocols */,
+			);
+			path = HomeView;
+			sourceTree = "<group>";
+		};
+		333FE27C2C7F122D008DE88F /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				333FE27D2C7F1233008DE88F /* DetailView */,
+				333FE27B2C7F121A008DE88F /* HomeView */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		333FE27D2C7F1233008DE88F /* DetailView */ = {
+			isa = PBXGroup;
+			children = (
+				333FE27E2C7F12AA008DE88F /* DetailView.swift */,
+				333FE2862C7F131B008DE88F /* DetailInteractor.swift */,
+				333FE2822C7F12D8008DE88F /* DetailPresenter.swift */,
+				333FE2882C7F1335008DE88F /* DetailEntitiy.swift */,
+				333FE2842C7F1307008DE88F /* DetailRouter.swift */,
+				333FE2802C7F12C4008DE88F /* DetailProtocols.swift */,
+			);
+			path = DetailView;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -83,6 +204,10 @@
 			dependencies = (
 			);
 			name = ViperDemo;
+			packageProductDependencies = (
+				333FE25D2C6E4388008DE88F /* Alamofire */,
+				333FE25F2C6E4388008DE88F /* AlamofireDynamic */,
+			);
 			productName = ViperDemo;
 			productReference = 333FE2452C6E4256008DE88F /* ViperDemo.app */;
 			productType = "com.apple.product-type.application";
@@ -111,6 +236,9 @@
 				Base,
 			);
 			mainGroup = 333FE23C2C6E4256008DE88F;
+			packageReferences = (
+				333FE25C2C6E4388008DE88F /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			productRefGroup = 333FE2462C6E4256008DE88F /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -128,6 +256,7 @@
 				333FE2522C6E4257008DE88F /* Assets.xcassets in Resources */,
 				333FE2552C6E4257008DE88F /* Base in Resources */,
 				333FE2502C6E4256008DE88F /* Base in Resources */,
+				333FE2782C7E066E008DE88F /* PostListViewController.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -138,9 +267,23 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				333FE2852C7F1307008DE88F /* DetailRouter.swift in Sources */,
+				333FE26E2C7DFB25008DE88F /* PostListViewController.swift in Sources */,
+				333FE27F2C7F12AA008DE88F /* DetailView.swift in Sources */,
+				333FE2702C7DFB59008DE88F /* PostListProtocols.swift in Sources */,
 				333FE24D2C6E4256008DE88F /* ViewController.swift in Sources */,
+				333FE2892C7F1335008DE88F /* DetailEntitiy.swift in Sources */,
 				333FE2492C6E4256008DE88F /* AppDelegate.swift in Sources */,
+				333FE2832C7F12D8008DE88F /* DetailPresenter.swift in Sources */,
+				333FE2622C7DE676008DE88F /* ViewModel.swift in Sources */,
+				333FE2812C7F12C4008DE88F /* DetailProtocols.swift in Sources */,
+				333FE2662C7DE98B008DE88F /* UITableViewCell + Extension.swift in Sources */,
+				333FE2762C7E05CD008DE88F /* PostListRouter.swift in Sources */,
+				333FE2742C7E021D008DE88F /* PostListPresenter.swift in Sources */,
+				333FE2722C7DFF6B008DE88F /* PostListInteractor.swift in Sources */,
+				333FE2642C7DE6CE008DE88F /* ResponseModel.swift in Sources */,
 				333FE24B2C6E4256008DE88F /* SceneDelegate.swift in Sources */,
+				333FE2872C7F131B008DE88F /* DetailInteractor.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -363,6 +506,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		333FE25C2C6E4388008DE88F /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = exactVersion;
+				version = 5.9.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		333FE25D2C6E4388008DE88F /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 333FE25C2C6E4388008DE88F /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		333FE25F2C6E4388008DE88F /* AlamofireDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 333FE25C2C6E4388008DE88F /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = AlamofireDynamic;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 333FE23D2C6E4256008DE88F /* Project object */;
 }
